@@ -67201,3 +67201,90 @@ All 9 phases complete!
 [2026-12-19T11:20:58.587Z] 
 All 9 phases complete!
 [2026-12-19T11:20:58.587Z] Deployed: 01-extensions, 02-tables, 03-functions, 04-security, 05-cron-jobs, 06-realtime, 07-recipes, 08-aliases, 09-web-deploy
+[2026-12-19T16:23:37.872Z] PantryFit — deploying ALL phases
+[2026-12-19T16:23:37.874Z] Supabase: https://iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:37.874Z] Found 9 phases to deploy
+[2026-12-19T16:23:37.874Z] 
+=== 01-extensions: Enable database extensions ===
+[2026-12-19T16:23:37.874Z]   Running 3 SQL statement(s)...
+[2026-12-19T16:23:37.899Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:37.924Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:37.948Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:37.948Z]   Completed: 01-extensions
+[2026-12-19T16:23:37.948Z] 
+=== 02-tables: Create all database tables ===
+[2026-12-19T16:23:37.948Z]   Running 17 SQL statement(s)...
+[2026-12-19T16:23:37.965Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:37.984Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.002Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.009Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.028Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.046Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.069Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.085Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.090Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.096Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.102Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.109Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.113Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.128Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.146Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.173Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.180Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.180Z]   Completed: 02-tables
+[2026-12-19T16:23:38.180Z] 
+=== 03-functions: Create database functions and triggers ===
+[2026-12-19T16:23:38.180Z]   Running 7 SQL statement(s)...
+[2026-12-19T16:23:38.190Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.202Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.209Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.214Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.230Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.235Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.239Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.239Z]   Completed: 03-functions
+[2026-12-19T16:23:38.239Z] 
+=== 04-security: Set up data security ===
+[2026-12-19T16:23:38.239Z]   Running 2 SQL statement(s)...
+[2026-12-19T16:23:38.251Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.257Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.258Z]   Completed: 04-security
+[2026-12-19T16:23:38.258Z] 
+=== 05-cron-jobs: Start 6 background jobs ===
+[2026-12-19T16:23:38.258Z]   Running 6 SQL statement(s)...
+[2026-12-19T16:23:38.280Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.298Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.303Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.307Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.315Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.321Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.321Z]   Completed: 05-cron-jobs
+[2026-12-19T16:23:38.321Z] 
+=== 06-realtime: Enable live sync between devices ===
+[2026-12-19T16:23:38.321Z]   Running 5 SQL statement(s)...
+[2026-12-19T16:23:38.330Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.336Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.340Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.357Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.362Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.362Z]   Completed: 06-realtime
+[2026-12-19T16:23:38.362Z] 
+=== 07-recipes: Add 50 recipes to the database ===
+[2026-12-19T16:23:38.362Z]   Running 1 SQL statement(s)...
+[2026-12-19T16:23:38.367Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.367Z]   Completed: 07-recipes
+[2026-12-19T16:23:38.367Z] 
+=== 08-aliases: Add ingredient matching data ===
+[2026-12-19T16:23:38.367Z]   Running 1 SQL statement(s)...
+[2026-12-19T16:23:38.378Z]   SQL error: getaddrinfo ENOTFOUND iszksikttmdqgcwpuply.supabase.co
+[2026-12-19T16:23:38.378Z]   Completed: 08-aliases
+[2026-12-19T16:23:38.378Z] 
+=== 09-web-deploy: Deploy as installable web app ===
+[2026-12-19T16:23:38.423Z]   Written: manifest.json (648 chars)
+[2026-12-19T16:23:38.423Z]   Written: sw.js (1598 chars)
+[2026-12-19T16:23:38.423Z]   Written: icon-192.svg (1506 chars)
+[2026-12-19T16:23:38.423Z]   Written: icon-512.svg (1506 chars)
+[2026-12-19T16:23:38.423Z]   Completed: 09-web-deploy
+[2026-12-19T16:23:38.423Z] 
+All 9 phases complete!
+[2026-12-19T16:23:38.423Z] Deployed: 01-extensions, 02-tables, 03-functions, 04-security, 05-cron-jobs, 06-realtime, 07-recipes, 08-aliases, 09-web-deploy
